@@ -3,11 +3,12 @@ Welcome to the learning-webpack wiki!
 #Resource
 "https://webpack.github.io/docs/tutorials/getting-started/"
 
-#First Step
+# First Step
 * install npm
 * install webpack ( npm webpack -g ) 
   -g we use to install it globally so that from anywhere we can use webpack.
-#Next
+
+# Setup the Compilation
 * Create empty asp.net web application
 * add entry.js (document.write("It works.");)
 * add index.html
