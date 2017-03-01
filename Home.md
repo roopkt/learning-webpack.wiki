@@ -64,4 +64,26 @@ document.write(require("./content.js"));
 * And run compilation with 
 `webpack entry.js bundle.js --module-bind 'css=style-loader!css-loader'`
 
+* update your browser to see your application with yellow background.
+
+# Adding Config File
+
+* add new config file `webpack.config.js`
+`
+module.exports = {
+    entry: "./entry.js",
+    output: {
+        path: __dirname,
+        filename: "bundle.js"
+    },
+    module: {
+        loaders: [
+            { test: /\.css$/, loader: "style!css" }
+        ]
+    }
+};
+`
+
+* now just run `webpack` command to compile !
+* update your browser to see your application with yellow background.
 
