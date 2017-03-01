@@ -101,5 +101,9 @@ I love this feature too !!! It helps to develop your app super fast.
 
 * Install webpack-dev-server by running below command
 `npm install webpack-dev-server -g`
+* then run below command
+`webpack-dev-server --progress --colors`
+* now navigate to below url 
+[http://localhost:8080/webpack-dev-server/bundle](http://localhost:8080/webpack-dev-server/bundle)
 
 
