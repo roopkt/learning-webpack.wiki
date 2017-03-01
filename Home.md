@@ -25,7 +25,7 @@ Welcome to the learning-webpack wiki!
 * I am using Powershell, I go to app location and run below command to create bundle.js file
 webpack entry.js bundle.js
 
-# Second file
+# Adding Second file
 * add content.js add below code
 `module.exports = "It works from content.js.";`
 
@@ -54,3 +54,14 @@ document.write(require("./content.js"));
 `
 
 * Recompile and update your browser to see your application with yellow background.
+
+# Binding loaders
+
+* update entry.js
+`require("./style.css");
+document.write(require("./content.js"));
+`
+* And run compilation with 
+`webpack entry.js bundle.js --module-bind 'css=style-loader!css-loader'`
+
+
