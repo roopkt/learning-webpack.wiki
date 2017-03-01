@@ -33,3 +33,11 @@ webpack entry.js bundle.js
 `document.write(require("./content.js"));`
 * Recompile with below command in powershell
 `webpack entry.js bundle.js`
+
+
+# Using Loaders
+
+In order to compile css files we need css and style loaders. 
+That we can install from npm.
+
+
