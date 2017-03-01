@@ -105,5 +105,7 @@ I love this feature too !!! It helps to develop your app super fast.
 `webpack-dev-server --progress --colors`
 * now navigate to below url 
 [http://localhost:8080/webpack-dev-server/bundle](http://localhost:8080/webpack-dev-server/bundle)
+* The important part is it will keep watch mode on and the moment you change something it will compile and refresh your app page automatically. 
+* It is very useful. I find this very helpful.
 
 
