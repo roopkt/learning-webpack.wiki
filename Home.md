@@ -93,3 +93,13 @@ I love this feature it is super cool !
 * run this command `webpack --progress --colors --watch`
 * do any changes webpack will automatically compile for you!
 * update your browser to see your application with new changes.
+
+# DEVELOPMENT SERVER
+
+This feature I would have told very early but I think its okay !
+I love this feature too !!! It helps to develop your app super fast.
+
+* Install webpack-dev-server by running below command
+`npm install webpack-dev-server -g`
+
+
