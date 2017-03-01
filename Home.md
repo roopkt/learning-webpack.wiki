@@ -40,4 +40,12 @@ webpack entry.js bundle.js
 In order to compile css files we need css and style loaders. 
 That we can install from npm.
 
+* add style.css
+`body {
+    background: yellow;
+}`
+
+* update entry.js
+`require("!style!css!./style.css");`
+
 
