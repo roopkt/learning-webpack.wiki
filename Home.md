@@ -46,6 +46,8 @@ That we can install from npm.
 }`
 
 * update entry.js
-`require("!style-loader!css-loader!./style.css");`
+`require("!style-loader!css-loader!./style.css");
+document.write(require("./content.js"));
+`
 
 * Recompile and update your browser to see your application with yellow background.
