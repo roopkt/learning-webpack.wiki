@@ -31,3 +31,5 @@ webpack entry.js bundle.js
 
 * update entry.js
 `document.write(require("./content.js"));`
+* Recompile with below command in powershell
+`webpack entry.js bundle.js`
