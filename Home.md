@@ -1,0 +1,25 @@
+Welcome to the learning-webpack wiki!
+
+#Resource
+"https://webpack.github.io/docs/tutorials/getting-started/"
+
+#First Step
+* install npm
+* install webpack ( npm webpack -g ) 
+  -g we use to install it globally so that from anywhere we can use webpack.
+#Next
+* Create empty asp.net web application
+* add entry.js (document.write("It works.");)
+* add index.html
+ 
+`<html>`
+    `<head>`
+        `<meta charset="utf-8">`
+    `</head>`
+    `<body>`
+        `<script type="text/javascript" src="bundle.js" charset="utf-8"></script>`
+    `</body>`
+`</html>`
+ 
+* I am using Powershell, I go to app location and run below command to create bundle.js file
+webpack entry.js bundle.js
