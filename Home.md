@@ -87,3 +87,9 @@ module.exports = {
 * now just run `webpack` command to compile !
 * update your browser to see your application with yellow background.
 
+# WATCH MODE
+I love this feature it is super cool !
+
+* run this command `webpack --progress --colors --watch`
+* do any changes webpack will automatically compile for you!
+* update your browser to see your application with new changes.
