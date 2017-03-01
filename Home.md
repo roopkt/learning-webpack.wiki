@@ -24,3 +24,10 @@ Welcome to the learning-webpack wiki!
  
 * I am using Powershell, I go to app location and run below command to create bundle.js file
 webpack entry.js bundle.js
+
+# Second file
+* add content.js add below code
+`module.exports = "It works from content.js.";`
+
+* update entry.js
+`document.write(require("./content.js"));`
