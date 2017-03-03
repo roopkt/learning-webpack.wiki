@@ -1,6 +1,7 @@
 Welcome to the learning-webpack wiki!
 
 #Resource
+"https://github.com/joezimjs/Webpack-Introduction-Tutorial"
 "https://webpack.github.io/docs/tutorials/getting-started/"
 
 # First Step
