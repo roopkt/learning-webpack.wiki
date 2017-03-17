@@ -45,49 +45,51 @@ webpack entry.js bundle.js
 
 # Adding Second file
 * add content.js add below code
-`module.exports = "It works from content.js.";`
-
+```javascript
+module.exports = "It works from content.js.";
+```
 * update entry.js
-`document.write(require("./content.js"));`
+```javascript
+document.write(require("./content.js"));
+```
 * Recompile with below command in powershell
-`webpack entry.js bundle.js`
-
-
+```javascript
+webpack entry.js bundle.js
+```
 # Using Loaders
 
-In order to compile css files we need css and style loaders. 
-That we can install from npm.
-
-* install style and css loader run below command
-`npm install css-loader style-loader` in order to install loaders locally.
-
+In order to compile css files we need css and style loaders. These loaders, we can install from npm.
+* To install style and css loader run below command
+```json
+npm install css-loader style-loader
+``` in order to install loaders locally.
 * add style.css
-`body {
+```css
+body {
     background: yellow;
-}`
-
+}
+```
 * update entry.js
-`require("!style-loader!css-loader!./style.css");
+```javascript
+require("!style-loader!css-loader!./style.css");
 document.write(require("./content.js"));
-`
-
+```
 * Recompile and update your browser to see your application with yellow background.
-
 # Binding loaders
 
 * update entry.js
-`require("./style.css");
+```javascript
+require("./style.css");
 document.write(require("./content.js"));
-`
+```
 * And run compilation with 
-`webpack entry.js bundle.js --module-bind 'css=style-loader!css-loader'`
-
+```javascript
+webpack entry.js bundle.js --module-bind 'css=style-loader!css-loader'
+```
 * update your browser to see your application with yellow background.
-
 # Adding Config File
-
 * add new config file `webpack.config.js`
-`
+```javascript
 module.exports = {
     entry: "./entry.js",
     output: {
@@ -100,9 +102,8 @@ module.exports = {
         ]
     }
 };
-`
-
-* now just run `webpack` command to compile !
+```
+* now just run ```webpack``` command to compile !
 * update your browser to see your application with yellow background.
 
 # WATCH MODE
