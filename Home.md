@@ -6,6 +6,7 @@ Welcome to the learning-webpack wiki!
 
 # First Step
 * install npm
+If you do not have node installed in your machine. Please install node from below url 
 * install webpack ( npm webpack -g ) 
   -g we use to install it globally so that from anywhere we can use webpack.
 
